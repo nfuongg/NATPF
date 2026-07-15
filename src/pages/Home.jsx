@@ -12,8 +12,8 @@ const assetPath = (fileName) =>
 
 const images = {
   hero: assetPath("kh4.jpg"),
-  aboutFeature: assetPath("nat1.jpg"),
-  aboutPortrait: assetPath("nat2.jpg"),
+  aboutFeature: assetPath("nat36.jpg"),
+  aboutPortrait: assetPath("nat37.jpg"),
   setupMain: assetPath("td4.jpg"),
   setupLaptop: assetPath("td6.jpg"),
   setupCreative: assetPath("td5.jpg"),
